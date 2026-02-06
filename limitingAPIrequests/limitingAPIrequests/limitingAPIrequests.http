@@ -1,0 +1,6 @@
+@limitingAPIrequests_HostAddress = http://localhost:5207
+
+GET {{limitingAPIrequests_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
